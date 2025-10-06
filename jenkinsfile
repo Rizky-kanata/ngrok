@@ -3,9 +3,8 @@ pipeline {
     stages {
         stage('Hello') {
             steps {
-                echo 'My Jenkins Pipeline Github'
+                echo 'My Jenkins Pipeline'
             }
         }
-        
     }
 }
